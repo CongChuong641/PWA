@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial;background:#f9fafb;color:#111827}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#2563eb;color:#fff}
+.container{max-width:980px;margin:16px auto;padding:0 12px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px;margin-bottom:14px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+#fcForm{display:grid;grid-template-columns:1fr 1fr auto;gap:10px}
+#fcForm input{padding:10px;border:1px solid #d1d5db;border-radius:10px}
+#fcForm button{padding:10px 14px;border:none;border-radius:10px;background:#2563eb;color:#fff;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.flip{perspective:900px}
+.flip-inner{position:relative;width:100%;min-height:140px;transform-style:preserve-3d;transition:transform .5s}
+.flip.flipped .flip-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border:1px solid #e5e7eb;border-radius:12px;background:#fff;display:grid;place-items:center;padding:12px;backface-visibility:hidden}
+.face.back{transform:rotateY(180deg);background:#f3f4f6}
+.actions{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
+.del{padding:6px 10px;border:1px solid #ef4444;background:#fff;color:#ef4444;border-radius:8px;cursor:pointer}
+.center{display:grid;place-items:center;min-height:100vh}
+@media(max-width:720px){#fcForm{grid-template-columns:1fr;}}
